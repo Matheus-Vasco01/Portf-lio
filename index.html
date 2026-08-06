@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matheus Vasconcelos | Desenvolvedor & Suporte de TI / NOC</title>
+    <meta name="description" content="Portfólio profissional de Matheus Vasconcelos - Estudante de ADS, Desenvolvedor (Flutter, Python, Java, SQL) e Especialista em Suporte de TI & NOC.">
+    <meta name="keywords" content="Matheus Vasconcelos, Portfólio, ADS, Biopark, Flutter, Dart, Python, NOC, Redes, Suporte TI, SQL Server, Desenvolvedor">
+    <meta name="author" content="Matheus Vasconcelos">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Matheus Vasconcelos | Portfólio Profissional">
+    <meta property="og:description" content="Estudante de Análise e Desenvolvimento de Sistemas, Desenvolvedor Mobile/Python e Especialista em Infraestrutura de Redes e NOC.">
+    <meta property="og:image" content="assets/matheus.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-code">&lt;</span>MV<span class="logo-code"> /&gt;</span>
+                <span class="logo-dot">.dev</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> Sobre</a></li>
+                    <li><a href="#experience" class="nav-link"><i class="fa-solid fa-briefcase"></i> Experiência</a></li>
+                    <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Habilidades</a></li>
+                    <li><a href="#projects" class="nav-link"><i class="fa-solid fa-folder-open"></i> Projetos</a></li>
+                    <li><a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Formação</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/5544984217672?text=Ol%C3%A1%20Matheus,%20vi%20seu%20portf%C3%B3lio!" target="_blank" class="btn btn-nav-cta">
+                    <i class="fa-brands fa-whatsapp"></i> Fale Comigo
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Abrir Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="status-badge" data-aos="fade-down">
+                        <span class="status-dot"></span> Disponível para Oportunidades em TI & ADS
+                    </div>
+
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                        Olá, eu sou <br>
+                        <span class="gradient-text">Matheus Vasconcelos</span>
+                    </h1>
+
+                    <div class="typewriter-box" data-aos="fade-up" data-aos-delay="200">
+                        <span class="type-prefix">&gt;&nbsp;</span>
+                        <span id="typewriter-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+
+                    <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+                        Estudante de Análise e Desenvolvimento de Sistemas na <strong>Faculdade Biopark</strong>. 
+                        Apaixonado por criar soluções tecnológicas inteligentes em <strong>Dart/Flutter</strong>, <strong>Python</strong> e <strong>Java</strong>, combinado com sólida experiência prática em <strong>Suporte de TI, Infraestrutura de Redes e Monitoramento NOC</strong>.
+                    </p>
+
+                    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-rocket"></i> Ver Projetos
+                        </a>
+                        <a href="https://wa.me/5544984217672" target="_blank" class="btn btn-outline">
+                            <i class="fa-brands fa-whatsapp"></i> Conversar no WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="social-links" data-aos="fade-up" data-aos-delay="500">
+                        <a href="https://github.com/Matheus-Vasco01" target="_blank" class="social-icon" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="mailto:matheussvasconcelosss@gmail.com" class="social-icon" title="Enviar E-mail">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:5544984217672" class="social-icon" title="Ligar">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                        <a href="https://wa.me/5544984217672" target="_blank" class="social-icon" title="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="avatar-halo"></div>
+                    <div class="avatar-card">
+                        <img src="assets/matheus.jpg" alt="Matheus Vasconcelos" class="avatar-img">
+                        <div class="avatar-overlay"></div>
+                    </div>
+                    
+                    <!-- Floating Tech Badges -->
+                    <div class="floating-badge badge-1">
+                        <i class="fa-brands fa-python"></i> Python & AI
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fa-solid fa-network-wired"></i> NOC & Redes
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <i class="fa-solid fa-mobile-screen"></i> Flutter / Dart
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Quick Info Bar -->
+        <section class="stats-bar">
+            <div class="container stats-container">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="stat-info">
+                        <h3>Biopark ADS</h3>
+                        <p>Tecnologia em ADS (2024 - 2026)</p>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-server"></i></div>
+                    <div class="stat-info">
+                        <h3>NOC & Suporte TI</h3>
+                        <p>Monitoramento e Redes em Tempo Real</p>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="stat-info">
+                        <h3>Dev Multiplataforma</h3>
+                        <p>Flutter, Python, Java & SQL</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// CONHEÇA MAIS</span>
+                    <h2 class="section-title">Sobre Mim</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="about-text">
+                            <h3>Desenvolvedor Focado em Resultados & Infraestrutura de TI</h3>
+                            <p>
+                                Tenho 19 anos, moro em Jesuítas/PR e curso <strong>Tecnologia em Análise e Desenvolvimento de Sistemas na Faculdade Biopark</strong>. Sou movido pela vontade constante de evoluir, resolver desafios técnicos complexos e contribuir para a eficiência de equipes de tecnologia.
+                            </p>
+                            <p>
+                                Minha trajetória combina o universo do <strong>Desenvolvimento de Software (Dart/Flutter, Python, Java e SQL)</strong> com a prática diária em <strong>Suporte Técnico N1/N2, Configuração de Equipamentos de Rede (ONTs/ONUs/Roteadores) e Monitoramento de Infraestrutura (NOC)</strong> com a ferramenta The Dude.
+                            </p>
+
+                            <div class="about-details-grid">
+                                <div class="detail-item">
+                                    <span class="detail-label"><i class="fa-solid fa-location-dot"></i> Localização:</span>
+                                    <span class="detail-value">Jesuítas - PR</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label"><i class="fa-solid fa-envelope"></i> E-mail:</span>
+                                    <span class="detail-value">matheussvasconcelosss@gmail.com</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label"><i class="fa-solid fa-phone"></i> Telefone:</span>
+                                    <span class="detail-value">(44) 98421-7672</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label"><i class="fa-solid fa-language"></i> Idiomas:</span>
+                                    <span class="detail-value">Português (Nativo), Inglês e Espanhol Básicos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Code Console Widget -->
+                    <div class="console-widget glass-card">
+                        <div class="console-header">
+                            <div class="console-buttons">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="console-title">matheus_profile.py</span>
+                        </div>
+                        <div class="console-body">
+                            <pre><code><span class="token-keyword">class</span> <span class="token-class">Developer</span>:
+    <span class="token-keyword">def</span> <span class="token-function">__init__</span>(self):
+        self.name = <span class="token-string">"Matheus Vasconcelos"</span>
+        self.age = <span class="token-number">19</span>
+        self.education = <span class="token-string">"ADS @ Faculdade Biopark"</span>
+        self.current_role = <span class="token-string">"Suporte TI / NOC @ Computech"</span>
+        self.core_skills = [
+            <span class="token-string">"Flutter & Dart"</span>, 
+            <span class="token-string">"Python & AI Prompts"</span>, 
+            <span class="token-string">"Java & Spring"</span>,
+            <span class="token-string">"SQL Server"</span>,
+            <span class="token-string">"Redes & NOC (The Dude)"</span>
+        ]
+        self.location = <span class="token-string">"Jesuítas - PR"</span>
+
+    <span class="token-keyword">def</span> <span class="token-function">get_objective</span>(self):
+        <span class="token-keyword">return</span> <span class="token-string">"Contribuir para soluções inovadoras e agregar valor máximo à empresa!"</span>
+
+me = Developer()
+print(me.get_objective())</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// CARREIRA PROFISSIONAL</span>
+                    <h2 class="section-title">Experiência de Trabalho</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline">
+
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i class="fa-solid fa-server"></i></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <span class="company-badge">Computech Jesuítas</span>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar-days"></i> 2025 - 2026 (Atual)</span>
+                            </div>
+                            <h3 class="role-title">Suporte de TI & Monitoramento de Infraestrutura (NOC)</h3>
+                            <p class="role-location"><i class="fa-solid fa-building"></i> Provedor de Internet</p>
+
+                            <ul class="experience-list">
+                                <li><i class="fa-solid fa-check"></i> Atendimento técnico especializado a clientes via telefone, acesso remoto e presencial.</li>
+                                <li><i class="fa-solid fa-check"></i> Configuração e provisionamento de equipamentos de rede (Roteadores, ONTs e ONUs).</li>
+                                <li><i class="fa-solid fa-check"></i> Diagnóstico e resolução de problemas de conectividade, latência e infraestrutura de rede.</li>
+                                <li><i class="fa-solid fa-check"></i> Monitoramento contínuo de ativos de rede para garantia de alta disponibilidade do serviço.</li>
+                                <li><i class="fa-solid fa-check"></i> <strong>Monitoramento NOC:</strong> Acompanhamento em tempo real de torres e POPs utilizando a ferramenta <strong>The Dude</strong>.</li>
+                            </ul>
+
+                            <div class="tech-tags">
+                                <span class="tag">NOC</span>
+                                <span class="tag">The Dude</span>
+                                <span class="tag">Roteadores</span>
+                                <span class="tag">ONT / ONU</span>
+                                <span class="tag">Diagnóstico de Redes</span>
+                                <span class="tag">Suporte N1/N2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"><i class="fa-solid fa-file-invoice"></i></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <span class="company-badge alt">Ademak Contabilidade</span>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar-days"></i> 2024 - 2025</span>
+                            </div>
+                            <h3 class="role-title">Auxiliar de Atendimento & Gestão de Documentos</h3>
+                            <p class="role-location"><i class="fa-solid fa-building"></i> Escritório de Contabilidade e Despachante</p>
+
+                            <ul class="experience-list">
+                                <li><i class="fa-solid fa-check"></i> Atendimento ao cliente e comunicação ágil através das mídias sociais.</li>
+                                <li><i class="fa-solid fa-check"></i> Gestão, conferência e organização de documentação contábil e de veículos.</li>
+                                <li><i class="fa-solid fa-check"></i> Emissão e guias de impostos, transferências e processos de troca de placas.</li>
+                                <li><i class="fa-solid fa-check"></i> Pesquisas de débitos veiculares, pontuação de CNH e agendamento de vistorias.</li>
+                            </ul>
+
+                            <div class="tech-tags">
+                                <span class="tag">Atendimento ao Cliente</span>
+                                <span class="tag">Gestão de Documentos</span>
+                                <span class="tag">Comunicação Social</span>
+                                <span class="tag">Sistemas Administrativos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical & Soft Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// CONHECIMENTOS TÉCNICOS</span>
+                    <h2 class="section-title">Habilidades & Tecnologias</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Skill Filter Tabs -->
+                <div class="skill-tabs">
+                    <button class="tab-btn active" data-filter="all">Todas</button>
+                    <button class="tab-btn" data-filter="dev">Desenvolvimento</button>
+                    <button class="tab-btn" data-filter="infra">Infraestrutura & Redes</button>
+                    <button class="tab-btn" data-filter="db">Banco de Dados & IA</button>
+                    <button class="tab-btn" data-filter="soft">Soft Skills</button>
+                </div>
+
+                <div class="skills-grid">
+                    
+                    <!-- Dev Skills -->
+                    <div class="skill-card glass-card" data-category="dev">
+                        <div class="skill-icon flutter"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h4 class="skill-name">Dart / Flutter</h4>
+                        <p class="skill-desc">Desenvolvimento Mobile & Projeto NuMed</p>
+                        <div class="skill-badge">Avançado / Projeto Prático</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="dev">
+                        <div class="skill-icon python"><i class="fa-brands fa-python"></i></div>
+                        <h4 class="skill-name">Python & Automação</h4>
+                        <p class="skill-desc">Scripts, Séries Temporais e IA</p>
+                        <div class="skill-badge">Prático / Certificado</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="dev">
+                        <div class="skill-icon java"><i class="fa-brands fa-java"></i></div>
+                        <h4 class="skill-name">Java (POO & Spring)</h4>
+                        <p class="skill-desc">Orientação a Objetos e Microserviços</p>
+                        <div class="skill-badge">Acadêmico / Hands-on</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="dev">
+                        <div class="skill-icon c-lang"><i class="fa-solid fa-code"></i></div>
+                        <h4 class="skill-name">Linguagem C</h4>
+                        <p class="skill-desc">Lógica de Programação & Algoritmos</p>
+                        <div class="skill-badge">Certificado Udemy</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="dev">
+                        <div class="skill-icon web"><i class="fa-brands fa-html5"></i></div>
+                        <h4 class="skill-name">HTML5, CSS3 & JS</h4>
+                        <p class="skill-desc">Construção de Interfaces Web</p>
+                        <div class="skill-badge">Web Fundamental</div>
+                    </div>
+
+                    <!-- Infra & Redes -->
+                    <div class="skill-card glass-card" data-category="infra">
+                        <div class="skill-icon noc"><i class="fa-solid fa-tower-cell"></i></div>
+                        <h4 class="skill-name">Monitoramento NOC (The Dude)</h4>
+                        <p class="skill-desc">Acompanhamento de Torres & POPs</p>
+                        <div class="skill-badge">Prática Diária</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="infra">
+                        <div class="skill-icon router"><i class="fa-solid fa-network-wired"></i></div>
+                        <h4 class="skill-name">Redes & Roteadores</h4>
+                        <p class="skill-desc">Provisionamento ONT/ONU & Intelbras</p>
+
+                        <div class="skill-badge">Certificado Intelbras 2026</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="infra">
+                        <div class="skill-icon win"><i class="fa-brands fa-windows"></i></div>
+                        <h4 class="skill-name">Windows Avançado</h4>
+                        <p class="skill-desc">Manutenção, Suporte e Diagnóstico</p>
+                        <div class="skill-badge">Proficiente</div>
+                    </div>
+
+                    <!-- DB & IA -->
+                    <div class="skill-card glass-card" data-category="db">
+                        <div class="skill-icon sql"><i class="fa-solid fa-database"></i></div>
+                        <h4 class="skill-name">SQL Server</h4>
+                        <p class="skill-desc">Modelagem de Dados e Consultas SQL</p>
+                        <div class="skill-badge">Certificado Leveduca</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="db">
+                        <div class="skill-icon ai"><i class="fa-solid fa-brain"></i></div>
+                        <h4 class="skill-name">Engenharia de Prompts & IA</h4>
+                        <p class="skill-desc">Uso avançado de LLMs & ChatGPT com Python</p>
+                        <div class="skill-badge">Certificado Leveduca</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="dev">
+                        <div class="skill-icon git"><i class="fa-brands fa-git-alt"></i></div>
+                        <h4 class="skill-name">Git & GitHub</h4>
+                        <p class="skill-desc">Controle de Versão e Repositórios</p>
+                        <div class="skill-badge">Ativo</div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-card glass-card" data-category="soft">
+                        <div class="skill-icon team"><i class="fa-solid fa-users"></i></div>
+                        <h4 class="skill-name">Trabalho em Equipe</h4>
+                        <p class="skill-desc">Excelente comunicação e colaboração</p>
+                        <div class="skill-badge">Comportamental</div>
+                    </div>
+
+                    <div class="skill-card glass-card" data-category="soft">
+                        <div class="skill-icon adapt"><i class="fa-solid fa-bolt"></i></div>
+                        <h4 class="skill-name">Adaptabilidade & Proatividade</h4>
+                        <p class="skill-desc">Facilidade de aprendizado e iniciativa</p>
+                        <div class="skill-badge">Comportamental</div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// REPOSITÓRIOS & PORTFÓLIO</span>
+                    <h2 class="section-title">Projetos em Destaque</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- Project 1: NuMed -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner project-numed">
+                            <div class="project-type"><i class="fa-solid fa-heart-pulse"></i> Mobile App</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Projeto NuMed</h3>
+                            <p class="project-desc">
+                                Aplicativo de saúde e agendamento médico desenvolvido em <strong>Dart e Flutter</strong>. Foco em arquitetura limpa, navegação intuitiva e suporte completo ao paciente.
+                            </p>
+                            <div class="project-techs">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Mobile UI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Matheus-Vasco01/Numed" target="_blank" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Código no GitHub
+                                </a>
+                                <a href="https://github.com/Matheus-Vasco01/Prototipo_Numed" target="_blank" class="btn btn-sm btn-text">
+                                    Ver Protótipo <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Sistema de Monitoramento -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner project-noc">
+                            <div class="project-type"><i class="fa-solid fa-network-wired"></i> Infraestrutura & Python</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Sistema de Monitoramento de Redes</h3>
+                            <p class="project-desc">
+                                Ferramenta desenvolvida para apoio ao monitoramento de ativos de rede, testes de latência e integração com infraestrutura de suporte N1/N2.
+                            </p>
+                            <div class="project-techs">
+                                <span>Python</span>
+                                <span>Networking</span>
+                                <span>Monitoramento</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Matheus-Vasco01/Sistema-de-monitoramento" target="_blank" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Ver no GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Java & Microserviços -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner project-java">
+                            <div class="project-type"><i class="fa-brands fa-java"></i> Backend & POO</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Spring Boot & Microserviços Java</h3>
+                            <p class="project-desc">
+                                Projetos de Programação Orientada a Objetos (POO) e Arquitetura de Microserviços desenvolvidos no curso de ADS da Faculdade Biopark.
+                            </p>
+                            <div class="project-techs">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>POO</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Matheus-Vasco01/bpk-es-ads-poo-java2024" target="_blank" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Java POO
+                                </a>
+                                <a href="https://github.com/Matheus-Vasco01/library-spring-webmvc" target="_blank" class="btn btn-sm btn-text">
+                                    Spring MVC <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Python Time Series -->
+                    <div class="project-card glass-card">
+                        <div class="project-banner project-python">
+                            <div class="project-type"><i class="fa-brands fa-python"></i> Data & Python</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Python - Análise de Séries Temporais</h3>
+                            <p class="project-desc">
+                                Repositório voltado ao estudo e implementação de scripts em Python para tratamento de dados, análise preditiva e séries temporais.
+                            </p>
+                            <div class="project-techs">
+                                <span>Python</span>
+                                <span>Data Analysis</span>
+                                <span>Time Series</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Matheus-Vasco01/python_time_series" target="_blank" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Ver no GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="more-repos-cta">
+                    <a href="https://github.com/Matheus-Vasco01?tab=repositories" target="_blank" class="btn btn-primary">
+                        <i class="fa-brands fa-github"></i> Ver Todos os Repositórios no GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="section edu-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// FORMAÇÃO & QUALIFICAÇÕES</span>
+                    <h2 class="section-title">Educação e Certificados</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="edu-grid">
+                    
+                    <!-- Academic Education -->
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fa-solid fa-graduation-cap"></i> Formação Acadêmica</h3>
+                        
+                        <div class="edu-card glass-card">
+                            <div class="edu-period">2024 - 2026 (Em andamento)</div>
+                            <h4 class="edu-degree">Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)</h4>
+                            <p class="edu-institution"><i class="fa-solid fa-university"></i> Faculdade Biopark</p>
+                            <p class="edu-desc">Formação focada em engenharia de software, desenvolvimento web/mobile, banco de dados e arquitetura de sistemas.</p>
+                        </div>
+
+                        <div class="edu-card glass-card">
+                            <div class="edu-period">2017 - 2023</div>
+                            <h4 class="edu-degree">Ensino Médio Completo</h4>
+                            <p class="edu-institution"><i class="fa-solid fa-school"></i> Colégio Estadual Humberto de Alencar Castelo Branco</p>
+                            <p class="edu-desc">Concluído com distinção acadêmica e honrarias.</p>
+                        </div>
+                    </div>
+
+                    <!-- Certifications & Awards -->
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fa-solid fa-award"></i> Prêmios & Certificações</h3>
+
+                        <div class="cert-list">
+
+                            <div class="cert-item glass-card">
+                                <div class="cert-icon award"><i class="fa-solid fa-trophy"></i></div>
+                                <div class="cert-details">
+                                    <h4>Menções Honrosas (Top 5 Melhores da Turma)</h4>
+                                    <p>Colégio Humberto de Alencar Castelo Branco</p>
+                                </div>
+                            </div>
+
+                            <div class="cert-item glass-card">
+                                <div class="cert-icon net"><i class="fa-solid fa-network-wired"></i></div>
+                                <div class="cert-details">
+                                    <h4>Introdução às Redes de Computadores (2026)</h4>
+                                    <p>Academia Intelbras</p>
+                                </div>
+                            </div>
+
+                            <div class="cert-item glass-card">
+                                <div class="cert-icon py"><i class="fa-brands fa-python"></i></div>
+                                <div class="cert-details">
+                                    <h4>ChatGPT com Python</h4>
+                                    <p>Leveduca</p>
+                                </div>
+                            </div>
+
+                            <div class="cert-item glass-card">
+                                <div class="cert-icon db"><i class="fa-solid fa-database"></i></div>
+                                <div class="cert-details">
+                                    <h4>SQL Server: Conceitos Essenciais</h4>
+                                    <p>Leveduca</p>
+                                </div>
+                            </div>
+
+                            <div class="cert-item glass-card">
+                                <div class="cert-icon c-code"><i class="fa-solid fa-code"></i></div>
+                                <div class="cert-details">
+                                    <h4>Programação em Linguagem C Básico</h4>
+                                    <p>Udemy</p>
+                                </div>
+                            </div>
+
+                            <div class="cert-item glass-card">
+                                <div class="cert-icon work"><i class="fa-solid fa-briefcase"></i></div>
+                                <div class="cert-details">
+                                    <h4>Workshop em Empregabilidade</h4>
+                                    <p>Desenvolvimento Profissional</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">// VAMOS CONVERSAR</span>
+                    <h2 class="section-title">Entre em Contato</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-box glass-card">
+                    <div class="contact-info">
+                        <h3>Pronto para trabalharmos juntos?</h3>
+                        <p>
+                            Estou sempre aberto a novas oportunidades profissionais, projetos em tecnologia e conversas sobre desenvolvimento e infraestrutura. Entre em contato!
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="contact-method-item">
+                                <div class="method-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                                <div class="method-text">
+                                    <span class="method-label">WhatsApp Direct</span>
+                                    <a href="https://wa.me/5544984217672" target="_blank" class="method-value">(44) 98421-7672</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method-item">
+                                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="method-text">
+                                    <span class="method-label">E-mail Profissional</span>
+                                    <span class="method-value" id="email-value">matheussvasconcelosss@gmail.com</span>
+                                </div>
+                                <button class="btn-copy" id="btn-copy-email" title="Copiar E-mail">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <div class="contact-method-item">
+                                <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="method-text">
+                                    <span class="method-label">Localização</span>
+                                    <span class="method-value">Jesuítas - Paraná, Brasil</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-action-card">
+                        <div class="qr-glow-box">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <h4>Envie uma mensagem direta</h4>
+                        <p>Clique abaixo para abrir a conversa instantânea no WhatsApp.</p>
+                        <a href="https://wa.me/5544984217672?text=Ol%C3%A1%20Matheus,%20gostaria%20de%20falar%20com%20voc%C3%AA!" target="_blank" class="btn btn-primary btn-full">
+                            <i class="fa-brands fa-whatsapp"></i> Iniciar Conversa
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 <strong>Matheus Vasconcelos</strong>. Todos os direitos reservados.</p>
+            <p class="footer-sub">Desenvolvido com <i class="fa-solid fa-heart gradient-heart"></i> e alta tecnologia.</p>
+            <div class="footer-links">
+                <a href="https://github.com/Matheus-Vasco01" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#hero"><i class="fa-solid fa-arrow-up"></i> Voltar ao Topo</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-check-circle"></i> <span id="toast-message">E-mail copiado com sucesso!</span>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
