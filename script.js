@@ -9,11 +9,11 @@ document.addEventListener('DOMContentLoaded', () => {
        ---------------------------------------------------------------------- */
     const typewriterElement = document.getElementById('typewriter-text');
     const roles = [
-        "Estudante de ADS @ Biopark",
-        "Suporte de TI & Infraestrutura (NOC)",
-        "Desenvolvedor Flutter & Dart",
-        "Desenvolvedor Python & Automações",
-        "Desenvolvedor Java & SQL Server"
+        "Desenvolvedor & TI Júnior",
+        "Especialista em Redes & NOC (The Dude)",
+        "ADS @ Faculdade Biopark (Prati-Donaduzzi)",
+        "Dev Flutter & Dart (Projeto NuMed)",
+        "Dev Python, AI & SQL Server"
     ];
 
     let roleIndex = 0;
