@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const roles = [
         "Desenvolvedor & TI Júnior",
         "Especialista em Redes & NOC (The Dude)",
-        "ADS @ Faculdade Donaduzzi",
+        "Graduado em ADS @ Faculdade Donaduzzi",
         "Dev Flutter & Dart (Projeto NuMed)",
         "Dev Python, AI & SQL Server"
     ];
