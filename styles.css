@@ -1040,6 +1040,14 @@ body {
     background-size: cover;
     background-position: center;
 }
+.project-banner.project-barbearia {
+    background: linear-gradient(135deg, rgba(157, 78, 221, 0.9), rgba(0, 245, 212, 0.6));
+}
+
+.project-banner.project-globaltransportes {
+    background: linear-gradient(135deg, rgba(123, 44, 191, 0.9), rgba(255, 209, 102, 0.5));
+}
+
 
 .project-numed {
     background: linear-gradient(135deg, rgba(123, 44, 191, 0.8), rgba(0, 180, 216, 0.8));
