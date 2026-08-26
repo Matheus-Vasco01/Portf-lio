@@ -1057,6 +1057,15 @@ body {
     background: linear-gradient(135deg, rgba(255, 209, 102, 0.3), rgba(123, 44, 191, 0.8));
 }
 
+/* New project specific backgrounds */
+.project-barbearia {
+    background: linear-gradient(135deg, rgba(157, 78, 221, 0.8), rgba(0, 245, 212, 0.5));
+}
+.project-globaltransportes {
+    background: linear-gradient(135deg, rgba(123, 44, 191, 0.8), rgba(255, 209, 102, 0.4));
+}
+
+
 .project-type {
     background: rgba(0, 0, 0, 0.6);
     backdrop-filter: blur(8px);
