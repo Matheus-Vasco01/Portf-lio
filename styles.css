@@ -1073,6 +1073,10 @@ body {
     background: linear-gradient(135deg, rgba(123, 44, 191, 0.8), rgba(255, 209, 102, 0.4));
 }
 
+.project-vivaenf {
+    background: linear-gradient(135deg, rgba(23, 76, 60, 0.9), rgba(200, 121, 125, 0.75));
+}
+
 
 .project-type {
     background: rgba(0, 0, 0, 0.6);
